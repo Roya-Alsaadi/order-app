@@ -32,3 +32,8 @@ It failed with a Mockito "PotentialStubbingProblem" because the stub expected
 charge("C-1", 100.0) but the code called charge("C-1", 90.0) (because the
 bug applied the discount at exactly 100). I fixed the test to use "anyDouble()"
 for the amount.
+
+
+6. Pull Request test
+
+This line was added on a branch to test the pull request workflow.
